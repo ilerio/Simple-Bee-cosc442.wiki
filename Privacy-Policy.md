@@ -1,0 +1,1 @@
+The only information collected by Simple Bee is rudimentary. User information about how many user log in and how often they do so. This information cannot be used to identify you and will never be seared with third parties.
